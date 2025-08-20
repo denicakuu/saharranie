@@ -28,7 +28,15 @@ class ProductController extends Controller
      */
     public function store(Request $request)
     {
-        // Simpan produk baru ke database
+        $request->validate([
+            'name'=>'required',
+            'description'=>'required',
+            'price'=>'required',
+            'stock'=> 'required',
+
+        ]);
+        Product::create($request->all());
+        return redirect()->route('product.index');
     }
 
     /**
