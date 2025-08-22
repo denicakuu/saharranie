@@ -32,7 +32,10 @@
             <td class="p-3">{{ $p->price }}</td>
             <td class="p-3">{{ $p->stock }}</td>
             <td class="p-3">
-            </td>
+        <a href="{{  route('product.edit' , $p->id) }}">
+            <x-secondary-button>Edit</x-secondary-button>
+</a>
+        </td>
         </tr>
         @endforeach
     </tbody>

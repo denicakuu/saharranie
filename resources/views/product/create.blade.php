@@ -16,40 +16,39 @@
             <x-input-label for="name" :value="__('Name')" />
             <x-text-input id="name" class="block mt-1 w-full" type="text" name="name" :value="old('name')" required ="name" />
             <x-input-error :messages="$errors->get('name')" class="mt-2" />
-             <x-primary-button class="mt-4">
-                {{ __('Simpan') }}
-            </x-primary-button>
+           
+
                       </div>
         <!-- Description -->
          <div>
             <x-input-label for="description" :value="__('Description')" />
             <x-text-input id="description" class="block mt-1 w-full" type="text" description="description" :value="old('description')" required ="description" />
             <x-input-error :messages="$errors->get('description')" class="mt-2" />
-            <x-primary-button class="mt-4">
-                {{ __('Simpan') }}
-            </x-primary-button>
-                       </div>
+
+                    
+        </div>
          <!-- Price -->
          <div>
             <x-input-label for="price" :value="__('Price')" />
             <x-text-input id="price" class="block mt-1 w-full" type="number" price="price" :value="old('price')" required ="price" />
             <x-input-error :messages="$errors->get('price')" class="mt-2" />
-            <x-primary-button class="mt-4">
-                {{ __('Simpan') }}
-            </x-primary-button>
-                       </div>
+           
+    
+        </div>
          <!-- Stock -->
          <div>
             <x-input-label for="stock" :value="__('Stock')" />
             <x-text-input id="stock" class="block mt-1 w-full" type="number" stock="stock" :value="old('stock')" required ="stock" />
             <x-input-error :messages="$errors->get('stock')" class="mt-2" />
-            <x-primary-button class="mt-4">
+           
+         </div>
+                        <x-primary-button class="mt-4">
                 {{ __('Simpan') }}
             </x-primary-button>
-                       </div>
+
 
                     </form>
-                </div>
+         </div>
             </div>
         </div>
     </div>
